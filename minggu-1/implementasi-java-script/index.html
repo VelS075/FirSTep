@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>implementasi js dasar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Latihan js dasar</h1>
+    </header>
+    <main>
+        <form id="biodata">
+            <h2>#Formulir Biodata</h2>
+            <label for="nama">Nama</label>
+            <input type="text" name="nama" id="nama" placeholder="Wajib isi!" value="Default" required>
+            <label for="umur">Umur</label>
+            <input type="number" name="umur" id="umur" placeholder="Wajib isi!" value="18" required>
+            <fieldset id="status">
+                <legend>Status kehadiran</legend>
+                <label for="aktif">aktif</label>
+                <input type="radio" name="status" id="aktif" value="aktif" checked>
+                <label for="tidak_aktif">tidak aktif</label>
+                <input type="radio" name="status" id="tidak_aktif" value="tidak_aktif">
+            </fieldset>
+            <button type="submit" onclick="getInfo()">kirim</button>
+        </form>
+        <form id="kalkulator">
+            <h2>#Operasi Penjumlahan</h2>
+            <label id="l_angka1" for="angka1">Angka pertama</label>
+            <label id="l_angka2" for="angka2">Angka kedua</label>
+            <select name="logo" id="logo">
+                <option value="tambah">+</option>
+                <option value="kurang">-</option>
+                <option value="kali">x</option>
+                <option value="bagi">/</option>
+            </select>
+            <input type="number" name="angka1" id="angka1" value="0">
+            <input type="number" name="angka2" id="angka2" value="0">
+            <button type="submit" onclick="tambah()">Hasil</button>
+        </form>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+body {
+    background: linear-gradient(orange, green, yellow);
+    font-family: sans-serif;
+}
+
+main, header, footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+form {
+    width: min(420px, calc(100% - 32px));
+    background-color: gray;
+    padding: 20px;
+    border: solid white 2px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+button {
+    padding: 6px;
+    width: 80px;
+    border-radius: 10px;
+    border: solid white 2px;
+    background-color: blue;
+    color: white;
+    align-self: center;
+}
+
+button:hover {
+    background-color: aqua;
+    color: gray;
+}
+
+.wrapper {
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+}
+
+#kemampuan, #teknologi {
+    border-radius: 5px;
+    text-align: center;
+}
+
+label, legend {
+    color: rgb(0, 42, 255);
+}
+
+fieldset label {
+    color: black;
+}
+
+#jalur_pembelajaran {
+    text-align: center;
+    width: 160px;
+    padding: 10px;
+}
+
+#nama, #email{
+    padding: 10px;
+}
+
+#nama, #email, #jalur_pembelajaran, #alasan, .wrapper {
+    border: solid black 1px;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}

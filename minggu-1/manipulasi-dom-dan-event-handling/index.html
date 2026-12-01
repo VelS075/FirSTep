@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>belajar manipulasi dom dan event handling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ini web interaktif perdanaku yang bisa save load data realtime dengan fungsi yang jelas</h1>
+    </header>
+    <main>
+        <form id="inp">
+            <label for="nama">Nama</label>
+            <input class="spas" type="text" name="nama" id="nama" required placeholder="wajib diisi">
+            <label for="umur">Umur</label>
+            <input class="spas" type="number" name="umur" id="umur" required placeholder="wajib diisi">
+            <fieldset class="spas" id="status">
+                <legend>Status kelulusan</legend>
+                <label for="lulus">Lulus</label>
+                <input type="radio" name="status" id="lulus" value="lulus" required>
+                <label for="tidak">Tidak</label>
+                <input type="radio" name="status" id="tidak" value="tidak">
+            </fieldset>
+            <button type="submit">Tambah</button>
+        </form>
+        <section id="tampilan">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Nama</th>
+                        <th id="midth" scope="col">Umur</th>
+                        <th scope="col">Status kelulusan</th>
+                    </tr>
+                </thead>
+                <tbody id="tabel">
+                </tbody>
+            </table>
+            <section id="tambahan">
+                <div>
+                    <p>Jumlah peserta lulus :</p>
+                    <p id="jumlah_lulus">0</p>
+                </div>
+                <div>
+                    <p>Jumlah peserta tidak lulus :</p>
+                    <p id="jumlah_tak_lulus">0</p>
+                </div>
+                <button id="hapus" type="button">Hapus terpilih</button>
+            </section>
+        </section>
+    </main>
+    <footer>
+        Made by Vels tanpa AI
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

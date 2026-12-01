@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulirku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>implementasi isi formulir</h1>
+    </header>
+    <main>
+        <form>
+            <label for="nama">Nama lengkap</label>
+            <input required type="text" id="nama" name="nama" placeholder="nama">
+            <label for="email">Email</label>
+            <input required type="email" name="email" id="email" placeholder="contoh@gmail.com">
+            <fieldset id="kemampuan">
+                <legend>Level Kemampuan</legend>
+                <section class="wrapper">
+                    <label for="level_kemampuan_rendah">rendah</label>
+                    <input required type="radio" name="level_kemampuan" id="level_kemampuan_rendah" value="pemula">
+                    <label for="level_kemampuan_menengah">menengah</label>
+                    <input type="radio" name="level_kemampuan" id="level_kemampuan_menengah" value="menengah">
+                    <label for="level_kemampuan_mahir">mahir</label>
+                    <input type="radio" name="level_kemampuan" id="level_kemampuan_mahir" value="mahir">
+                </section>
+            </fieldset>
+            <label for="jalur_pembelajaran">Jalur Pembelajaran</label>
+            <select name="jalur_pembelajaran" id="jalur_pembelajaran">
+                <option value="backend developer">backend developer</option>
+                <option value="frontend developer">frontend developer</option>
+                <option value="fullstack developer">fullstack developer</option>
+            </select>
+            <fieldset id="teknologi">
+                <legend>Teknologi yang diminati</legend>
+                <section class="wrapper">
+                    <label for="teknologi_yang_diminati_html_css">html/css</label>
+                    <input type="checkbox" name="teknologi_yang_diminati[]" id="teknologi_yang_diminati_html_css" value="html/css">
+                    <label for="teknologi_yang_diminati_javascript">java script</label>
+                    <input type="checkbox" name="teknologi_yang_diminati[]" id="teknologi_yang_diminati_javascript" value="javascript">
+                    <label for="teknologi_yang_diminati_php">php</label>
+                    <input type="checkbox" name="teknologi_yang_diminati[]" id="teknologi_yang_diminati_php" value="php">
+                    <label for="teknologi_yang_diminati_mysql">mysql</label>
+                    <input type="checkbox" name="teknologi_yang_diminati[]" id="teknologi_yang_diminati_mysql" value="mysql">
+                    <label for="teknologi_yang_diminati_laravel">laravel</label>
+                    <input type="checkbox" name="teknologi_yang_diminati[]" id="teknologi_yang_diminati_laravel" value="laravel">
+                </section>
+            </fieldset>
+            <label for="alasan">Alasan mengikuti program</label>
+            <textarea name="alasan" id="alasan"></textarea>
+            <button type="submit">Daftar</button>
+            
+        </form>
+    </main>
+    <footer>By vels</footer>
+</body>
+</html>

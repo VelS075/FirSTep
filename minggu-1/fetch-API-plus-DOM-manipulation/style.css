@@ -1,0 +1,67 @@
+body {
+    margin: 20px;
+    background: linear-gradient(aqua, violet, orange, yellow);
+    box-sizing: border-box;
+    font-family: sans-serif;
+    display: grid;
+    grid-template-rows: 1fr 2fr 1fr;
+    padding:  50px 200px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+main {
+    margin-bottom: 100px;
+    background-color: white;
+    border: solid black 1px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 
+        "tabel tombol"
+        "tabel pesan";
+    padding: 40px 20px;
+}
+
+main > table {
+    grid-area: tabel;
+    margin-right: 60px;
+}
+
+main > table > thead > tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: solid black 2px;
+}
+
+#htr1 {
+    border-right: solid black 1px;
+}
+
+#htr2 {
+    border-left: solid black 1px;
+}
+
+main > button {
+    grid-area: tombol;
+    height: 50%;
+    width: 50%;
+    justify-self: center;
+    align-self: center;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    font-weight: bolder;
+}
+
+main > label {
+    text-align: center;
+    grid-area: pesan;
+    margin-top: 50px;
+}

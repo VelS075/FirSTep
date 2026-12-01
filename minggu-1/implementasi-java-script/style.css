@@ -1,0 +1,79 @@
+* {
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(red, violet, purple, aqua);
+}
+
+header {
+    justify-self: center;
+    margin-top: 50px;
+    color: white;
+}
+
+main {
+    margin: 0px 200px;
+}
+
+#biodata {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 120px;
+    gap: 20px;
+    border: solid black 1px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+#kalkulator {
+    padding: 40px 180px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "head head head"
+        "label1 spasi label2"
+        "input1 logo input2"
+        "tombol tombol tombol";
+}
+
+#kalkulator > h2 {
+    grid-area: head;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background-color: wheat;
+    border: solid black 1px;
+    border-radius: 5px;
+}
+
+#l_angka1 {
+    grid-area: label1;
+    text-align: center;
+}
+
+#l_angka2 {
+    grid-area: label2;
+    text-align: center;
+}
+
+#angka1 {
+    grid-area: input1;
+}
+
+#logo {
+    grid-area: logo;
+    text-align: center;
+    font-size: larger;
+}
+
+#angka2 {
+    grid-area: input2;
+}
+
+#kalkulator > button {
+    grid-area: tombol;
+}
