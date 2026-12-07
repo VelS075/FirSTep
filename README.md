@@ -19,3 +19,7 @@ SEMANGATT SEMANGATTT DIRIKUUU!!!
 
 ## Git Remote Practice
 Testing synchronization between local and remote repositories.
+
+## Development Workflow
+This repository uses Git for version control
+and GitHub for remote repository management.
