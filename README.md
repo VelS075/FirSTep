@@ -16,3 +16,6 @@ Membangun fondasi kemampuan Web Developer
 sebagai persiapan menuju Backend Developer.
 
 SEMANGATT SEMANGATTT DIRIKUUU!!!
+
+## Git Remote Practice
+Testing synchronization between local and remote repositories.
