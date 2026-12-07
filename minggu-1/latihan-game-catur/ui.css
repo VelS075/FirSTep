@@ -1,0 +1,66 @@
+body {
+    margin: 0px;
+    box-sizing: border-box;
+    border: solid blue 1px;
+    background-color: black;
+    font-family: sans-serif;
+}
+
+main {
+    height: 100vh;
+    padding: 0px 180px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+#papan {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    border: solid rgb(157, 141, 87) 10px;
+}
+
+.bkgblack {
+    background: rgb(46, 33, 26) 10px;
+}
+
+.bkgwhite {
+    background: rgb(255, 242, 198) 10px;
+}
+
+#smenu {
+    font-weight: bold;
+    background-color: bisque;
+    padding: 40px;
+    display: grid;
+    grid-template-rows: 1fr 4fr 1fr 1fr 4fr;
+    grid-template-areas: 
+        "lhitam"
+        "hitam"
+        "spasi"
+        "lputih"
+        "putih";
+    align-items: center;
+    border: solid rgb(139, 124, 77) 10px;
+}
+
+#shitam {
+    grid-area: hitam;
+}
+
+#sputih {
+    grid-area: putih;
+}
+
+#lhitam {
+    grid-area: lhitam;
+}
+
+#lputih {
+    grid-area: lputih;
+}
+
+#shitam, #sputih {
+    display: grid;
+    grid-template-columns: 6fr 2fr 1fr;
+}
