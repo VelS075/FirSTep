@@ -4,9 +4,9 @@
     $umur = 0;
     $keahlian = [];
     $errors = [];
-    $submited = $_SERVER['REQUEST_METHOD']==='POST';
+    $submited = $_SERVER['REQUEST_METHOD'];
 
-    if($submited) {
+    if($submited==='POST') {
         $rawNama = $_POST['nama'] ?? '';
         $rawEmail = $_POST['email'] ?? '';
         $rawKeahlian = $_POST['keahlian'] ?? [];
